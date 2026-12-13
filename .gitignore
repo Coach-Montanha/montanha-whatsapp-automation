@@ -6,3 +6,11 @@ dist/
 .vercel/
 *.log
 
+
+# Backend Baileys - Seguranca RLAUR
+backend-baileys/node_modules/
+backend-baileys/auth_info_baileys/
+backend-baileys/uploads/
+backend-baileys/whatsapp_qr.png
+backend-baileys/*.log
+
